@@ -1,0 +1,31 @@
+# Dependensi — dipulihkan dengan `npm ci`, bukan disimpan di repo.
+node_modules/
+
+# Berkas APK aplikasi yang diuji.
+#
+# Sengaja TIDAK di-commit. Ada dua alasan, dan yang kedua memaksa:
+#
+# 1. APK-nya adalah aplikasi demo resmi WebdriverIO (com.wdiodemoapp) — bisa
+#    diunduh siapa pun dari rilis publiknya, jadi menyimpannya di sini tidak
+#    menambah apa pun yang tidak bisa didapat orang lain.
+#
+# 2. Ukurannya 104 MB. GitHub MENOLAK berkas di atas 100 MB, jadi repo yang
+#    memuatnya tidak bisa di-push sama sekali.
+#
+# Cara mendapatkannya ada di README.
+apps/*.apk
+
+# Keluaran laporan — hasil run, bukan sumber. Dibangkitkan ulang tiap eksekusi.
+allure-results/
+allure-report/
+.allure/
+
+# Log & artefak lokal
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Berkas environment — jangan pernah di-commit.
+.env
+.env.local
